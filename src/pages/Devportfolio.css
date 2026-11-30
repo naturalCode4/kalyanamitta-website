@@ -417,6 +417,30 @@
   background-color: #0f0f0f;
 }
 
+/* Full-bleed photo (not a cutout), so fill the circle instead of letterboxing;
+   nudged up to keep the face in frame. */
+.contact-image-col .portfolio-profile-pic.portfolio-pic-cover {
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* SonShip client photo under the testimonials: same framing it had up top. */
+.portfolio-profile-pic.portfolio-pic-contain {
+  width: 320px;
+  height: 370px;
+  object-fit: contain;
+  background-color: #0f0f0f;
+}
+
+.quote-photo-figure {
+  margin-top: 3rem;
+}
+
+.quote-photo-figure figcaption {
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
 /* Photo with a small caption underneath. */
 .portfolio-photo-figure {
   margin: 0;
@@ -439,13 +463,6 @@
   display: flex;
   justify-content: center;
   padding: 3rem 16px;
-}
-
-/* .quote-section carries its own large bottom padding (6rem), so this photo
-   otherwise sits much closer to the divider line below it than to the quote
-   text above. Pull it up to split the difference evenly. */
-.portfolio-photo-break-quotes {
-  margin-top: -6rem;
 }
 
 /* Same asymmetry, mirrored: .portfolio-section's own bottom padding (4rem)
@@ -476,6 +493,7 @@
 .portfolio-pic-gulls {
   max-width: 540px;
 }
+
 
 
 .contact-text-col {

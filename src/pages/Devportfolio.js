@@ -3,8 +3,8 @@ import { Helmet } from 'react-helmet';
 import './Devportfolio.css';
 import Section from '../components/Section';
 import picBio from '../assets/devportfolio-bio-photo.png';
+import picLaptop from '../assets/devportfolio-laptop-photo.jpg';
 import picSmoothie from '../assets/devportfolio-smoothie-photo.png';
-import pic70f59c8d from '../assets/70f59c8d-640e-438b-89e4-2c87df476923.jpeg';
 import picYoga from '../assets/adin-yoga-warrior.jpg';
 import picGulls from '../assets/devportfolio-gulls-photo.jpg';
 
@@ -354,8 +354,7 @@ const Portfolio = () => {
           <div className="contact-photo-row">
             <div className="contact-image-col">
               <figure className="portfolio-photo-figure">
-                <img src={picBio} alt='Adin "Stone Boy" Kramer' className="portfolio-profile-pic" />
-                <figcaption>With a happy client, the owner of the 'SonShip'</figcaption>
+                <img src={picLaptop} alt='Adin "Stone Boy" Kramer working on his laptop outdoors' className="portfolio-profile-pic portfolio-pic-cover" />
               </figure>
             </div>
             <div className="contact-intro">
@@ -444,7 +443,7 @@ const Portfolio = () => {
       </section>
 
       <div className="portfolio-photo-break portfolio-photo-break-wide">
-        <img src={picGulls} alt="Gulls in flight against a clear sky" className="portfolio-wide-pic portfolio-pic-gulls" />
+        <img src={picYoga} alt="Adin in warrior II pose in an open-air yoga studio" className="portfolio-wide-pic" />
       </div>
 
       <section className="quote-section">
@@ -456,12 +455,12 @@ const Portfolio = () => {
         <p><Flame />"Adin had a very thorough understanding of our different options as we navigated our website, and was able to elucidate them to us in a very simple manner."</p>
         <br></br>
         <p><Flame />"We are very satisfied with the creativity, intelligence, and beauty of his work and would be very quick to recommend his services."</p>
+        <figure className="portfolio-photo-figure quote-photo-figure">
+          <img src={picBio} alt="Adin with the owner of the SonShip" className="portfolio-profile-pic portfolio-pic-contain" />
+          <figcaption>With a happy client, the owner of the 'SonShip'</figcaption>
+        </figure>
         </div>
       </section>
-
-      <div className="portfolio-photo-break portfolio-photo-break-quotes">
-        <img src={picYoga} alt="Adin in warrior II pose in an open-air yoga studio" className="portfolio-wide-pic" />
-      </div>
 
       {/* Projects Grid */}
       <div className="container portfolio-section">
@@ -504,7 +503,7 @@ const Portfolio = () => {
       </div>
 
       <div className="portfolio-photo-break portfolio-photo-break-grid">
-        <img src={pic70f59c8d} alt="Adin" className="portfolio-profile-pic" />
+        <img src={picGulls} alt="Gulls in flight against a clear sky" className="portfolio-wide-pic portfolio-pic-gulls" />
       </div>
 
       {/* Call to action, repeated before the résumé */}
