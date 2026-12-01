@@ -61,16 +61,9 @@ const Home = () => {
           <div className="hero-content">
             <h1><u className="hero-underline">Healing On Tap</u></h1>
 
-            <p className="hero-subtitle">
-              Welcome.
-            </p>
-            <p className="hero-subtitle">
-              <em>This is where you:</em>
-            </p>
-
             <div className="hero-manifesto">
               <div className="manifesto-item">
-                <span className="manifesto-text">Become more calm, happy, free, and empowered – as your baseline,<br className="desktop-break" />and dissolve a lifetime of held pain.</span>
+                <span className="manifesto-text">Become more calm, happy, free, and empowered.<br className="desktop-break" />Dissolve the pain you hold.</span>
               </div>
               <div className="manifesto-connector"></div>
               <div className="manifesto-item">
@@ -78,15 +71,18 @@ const Home = () => {
               </div>
               <div className="manifesto-connector"></div>
               <div className="manifesto-item">
-                <span className="manifesto-text">Transform at the root level and<br className="desktop-break" />Gain the life you desire.</span>
+                <span className="manifesto-text">Transform at the root level.<br className="desktop-break" />Gain the life you desire.</span>
               </div>
             </div>
             
             <p className="hero-subtitle">
+              Welcome!
+            </p>
+            <p className="hero-subtitle">
               It is a joy and honor to support your breakthrough.
             </p>
             <p className="hero-subtitle">
-              This is your invitation. This work works. Are you ready?
+              This is your invitation to this work. Are you ready?
             </p>
 
             <div className="hero-buttons">
