@@ -5,7 +5,7 @@ import Section from '../components/Section';
 import picBio from '../assets/devportfolio-bio-photo.png';
 import picLaptop from '../assets/devportfolio-laptop-photo.jpg';
 import picSmoothie from '../assets/devportfolio-smoothie-photo.png';
-import picYoga from '../assets/adin-yoga-warrior.jpg';
+import picYoga from '../assets/adin-yoga-warrior-laptop.jpg';
 import picGulls from '../assets/devportfolio-gulls-photo.jpg';
 
 // You will need to put your resume PDF in public/assets/ or src/assets/
@@ -24,11 +24,11 @@ const WHATSAPP_URL = `https://wa.me/${PHONE_PARTS.join('')}?text=${encodeURIComp
 
 const WhatsAppCTA = () => (
   <div className="portfolio-whatsapp-cta">
-    <p className="portfolio-whatsapp-cta-line">To get started, send me a message on WhatsApp.</p>
+    <p className="portfolio-whatsapp-cta-line">To get started, send me a message on WhatsApp!</p>
     <p className="portfolio-whatsapp-cta-number">
       <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">{PHONE_DISPLAY}</a>
     </p>
-    <p className="portfolio-whatsapp-cta-sub">Tell me a bit about you and your project! I'll get back to you shortly.</p>
+    <p className="portfolio-whatsapp-cta-sub">Tell me about you and your conscious business! I'll get back to you shortly.</p>
   </div>
 );
 
@@ -267,13 +267,13 @@ const Portfolio = () => {
       link: null, 
       linkText: "Internal work – confidential"
     },
-    {
-      title: "GottaGo App",
-      role: "Creator & Educator",
-      description: "Developed a live, interactive, React/Node.js-based, crowd-sourced toilet-tracker application that informatively help users find bathrooms, leveraging the Google Maps API to build a customized map. Produced a YouTube tutorial demonstrating the development process and functionality.",
-      link: "https://www.youtube.com/watch?v=mmsOeCoWsU8",
-      linkText: "Watch Tutorial"
-    },
+    // {
+    //   title: "GottaGo App",
+    //   role: "Creator & Educator",
+    //   description: "Developed a live, interactive, React/Node.js-based, crowd-sourced toilet-tracker application that informatively help users find bathrooms, leveraging the Google Maps API to build a customized map. Produced a YouTube tutorial demonstrating the development process and functionality.",
+    //   link: "https://www.youtube.com/watch?v=mmsOeCoWsU8",
+    //   linkText: "Watch Tutorial"
+    // },
     {
       title: "U-Queue",
       role: "Fullstack Software Engineer",
@@ -281,27 +281,27 @@ const Portfolio = () => {
       // link: "https://www.u-queue.com/",
       // linkText: "Visit Website"
     },
-    {
-      title: "Constitution Quiz",
-      role: "Developer and Designer",
-      description: "Collaborated directly with the client to customize functionality and design according to her business’ vision & needs. Built a responsive web survey that generates the user’s bodily constitution and provides health guidance",
-      link: "https://constitution-quiz-hfs.netlify.app/",
-      linkText: "Visit Website"
-    },
-    {
-      title: "The Mobile Sanctuary - In Progress",
-      role: "Developer & Designer",
-      description: "Developing a custom website for a local business' offerings. Client is asking for a simple, mobile-friendly site focused on a soothing user experience.",
-      link: null,
-      linkText: "Coming Soon"
-    },
-    {
-      title: "Dharma Center Directory - In Progress",
-      role: "Creator, Developer, Designer, Educator",
-      description: "The Dharma Center Directory has the mission to make deep and authentic Buddhist practice accessible. It a living, crowdsourced map and global directory of authentic Dharma practice around the world – built to be by far the most robust directory available",
-      link: "https://dharma-gates.vercel.app",
-      linkText: "Visit Website"
-    },
+    // {
+    //   title: "Constitution Quiz",
+    //   role: "Developer and Designer",
+    //   description: "Collaborated directly with the client to customize functionality and design according to her business’ vision & needs. Built a responsive web survey that generates the user’s bodily constitution and provides health guidance",
+    //   link: "https://constitution-quiz-hfs.netlify.app/",
+    //   linkText: "Visit Website"
+    // },
+    // {
+    //   title: "The Mobile Sanctuary - In Progress",
+    //   role: "Developer & Designer",
+    //   description: "Developing a custom website for a local business' offerings. Client is asking for a simple, mobile-friendly site focused on a soothing user experience.",
+    //   link: null,
+    //   linkText: "Coming Soon"
+    // },
+    // {
+    //   title: "Dharma Center Directory - In Progress",
+    //   role: "Creator, Developer, Designer, Educator",
+    //   description: "The Dharma Center Directory has the mission to make deep and authentic Buddhist practice accessible. It a living, crowdsourced map and global directory of authentic Dharma practice around the world – built to be by far the most robust directory available",
+    //   link: "https://dharma-gates.vercel.app",
+    //   linkText: "Visit Website"
+    // },
     {
       title: "Music Genius",
       role: "Developer and Designer",
@@ -342,7 +342,7 @@ const Portfolio = () => {
           <h2>Software Engineer, Healing Practitioner</h2>
           {/* <h2>Adin "Stone Boy" Kramer</h2> */}
           <p className="portfolio-subtitle">
-            <span>Conscious Creations •</span> <span>Full Stack Web/App Development •</span> <span>UI/UX Design •</span> <span>Tech Infrastructure</span>
+            <span>Conscious Creations •</span> <span>Full Stack Web/App Development •</span> <span>UI/UX Design •</span> <span>Business Automations</span>
           </p>
         </div>
       </section>
@@ -358,16 +358,16 @@ const Portfolio = () => {
               </figure>
             </div>
             <div className="contact-intro">
-              <h3>Graciously handling the tech side of your conscious creation.</h3>
+              <h3>Graciously handling the tech side of your conscious business.</h3>
               <p><i>5+ years of experience, trusted by clients across the USA.</i></p>
             </div>
 
             <div className="contact-diamond-col">
-              <figure className="portfolio-photo-figure">
+              <figure className="portfolio-photo-figure portfolio-photo-figure-captioned">
                 <div className="portfolio-diamond-frame">
                   <img src={picSmoothie} alt="Adin working from a cafe" className="portfolio-diamond-pic" />
                 </div>
-                <figcaption>All websites are nutrient-infused.</figcaption>
+                <figcaption className="portfolio-caption-below">All websites are nutrient-infused.</figcaption>
               </figure>
             </div>
           </div>
@@ -375,48 +375,58 @@ const Portfolio = () => {
           {/* About (left) and highlights checklist (right), side by side */}
           <div className="contact-columns">
             <div className="contact-about">
+              <h3 className="contact-about-title">A Developer Who Gets <em>You</em></h3>
               <p>
-                I build beautiful, custom websites and apps for conscious businesses, practitioners, and communities. With me, you have a sincere spiritual being with the logical left-brain mind of a software engineer, working towards the betterment of mankind. I work closely with my clients to deliver a product that feels authentically like them. I produce clean code, thoughtful designs, and clear communication.
+                I build polished, custom websites and business automations for conscious businesses, spiritual centers and educators, healing practitioners, yoga studios, and those making a truly positive impact in this world.
               </p>
               <p>
-                I am strong in content writing, web design, the creative process, and the business side of things. You have the option to co-create with me, or bring a fully-formed project and I'll build it exactly as given – or anything in between.
+                With me, you get a big-hearted person devoted to a spiritual path, a healing practitioner, and a member of conscious community, with the gift of a pattern-loving, logical left brain that makes me a meticulous and creative software engineer.
+              </p>
+              <p>
+                I take the time to understand your work, your vision, and your brand, then build something that feels authentically like you. I explain the technical side in plain English.
+              </p>
+              <p>
+                I'm strong in web development, design, content writing, business strategy, and the visionary process. You can co-create with me, or bring a fully formed project and I'll build it exactly as given, or anything in between.
               </p>
               <p><i>
-                I hold in my heart that which leads to imperative collective awakening happening on Earth right now. Dharma and Yoga centers, healing practitioners, conscious creations and products, environmentally and socially positive organizations: Reach out – I am happy to connect and support you.
+                I hold in my heart the collective awakening happening on Earth right now. If you're part of it, say hello and tell me about you and your conscious work.
               </i></p>
             </div>
-            <ul className="list-checkmarks contact-highlights">
-              <li>
-                Affordable and flexible to fit your needs. Let's talk about your project.
-              </li>
-              <li>
-                You just work with me – no complication. 1 versatile engineer that can handle it all: consultation, full project management, design collaboration, build, website–business strategy, integrations, hosting, QA, ongoing support.
-              </li>
-              <li>
-                Plus, if you want it: I'm a strong writer and can help with your words, content, and story, not just the tech.
-              </li>
-              <li>
-                Websites are coded with love from scratch without templates. I also use Squarespace as appropriate.
-              </li>
-              <li>
-                Conscious creations without leaking life-force to AI.
-              </li>
-              <li>
-                Easy to work with, strong communicator, creative.
-              </li>
-              <li>
-                Quick turn-around time.
-              </li>
-              <li>
-                Available for long-term support.
-              </li>
-            </ul>
+            <div className="contact-highlights">
+              <h3 className="contact-about-title">Why Work With Me</h3>
+              <ul className="list-checkmarks">
+                <li>
+                  Affordable pricing, flexible to fit your needs. Let's talk about your project.
+                </li>
+                <li>
+                  No juggling multiple contractors. One versatile person for it all: consultation, business and creative strategy, project management, design, build, business automation (booking, payments, email list), hosting, testing, and ongoing support.
+                </li>
+                <li>
+                  Custom-built for you, with no cookie-cutter templates. I also use website builders like Squarespace when it's the better fit.
+                </li>
+                <li>
+                  As desired, I can help with your content: words, story, and vision — not just the tech.
+                </li>
+                <li>
+                  Integrity is very important to me. Easy to work with, transparent, a strong communicator, creative, and full of good energy.
+                </li>
+                <li>
+                  As needed, I can help you move through any mental or emotional blocks that arise in taking this big step (I double as an EFT guide, counselor, and friend ;) )
+                </li>
+                <li>
+                  Quick turnaround and long-term support available.
+                </li>
+                <li>
+                  5+ years in web development, 11 years in healing and spiritual practice.
+                </li>
+              </ul>
+            </div>
           </div>
 
           {/* Location + WhatsApp call to action */}
           <div className="contact-cta-col">
             <div className="contact-details">
-              <p><strong>Location:</strong> Anywhere / A Message or Call Away / USA</p>
+              <p><strong>Location:</strong> Virtual / A Call Away / U.S.A.</p>
             </div>
 
             <WhatsAppCTA />
@@ -443,7 +453,7 @@ const Portfolio = () => {
       </section>
 
       <div className="portfolio-photo-break portfolio-photo-break-wide">
-        <img src={picYoga} alt="Adin in warrior II pose in an open-air yoga studio" className="portfolio-wide-pic" />
+        <img src={picYoga} alt="Adin in warrior II pose in an open-air yoga studio, balancing a glowing laptop on his hand" className="portfolio-wide-pic" />
       </div>
 
       <section className="quote-section">
@@ -455,6 +465,8 @@ const Portfolio = () => {
         <p><Flame />"Adin had a very thorough understanding of our different options as we navigated our website, and was able to elucidate them to us in a very simple manner."</p>
         <br></br>
         <p><Flame />"We are very satisfied with the creativity, intelligence, and beauty of his work and would be very quick to recommend his services."</p>
+        <br></br>
+        <p><Flame />"Not only is Adin very pleasant to work with, he's a very creative thinker and was able to transform my ideas into a reality."</p>
         <figure className="portfolio-photo-figure quote-photo-figure">
           <img src={picBio} alt="Adin with the owner of the SonShip" className="portfolio-profile-pic portfolio-pic-contain" />
           <figcaption>With a happy client, the owner of the 'SonShip'</figcaption>
@@ -464,7 +476,7 @@ const Portfolio = () => {
 
       {/* Projects Grid */}
       <div className="container portfolio-section">
-        <h2 className="portfolio-section-title">Examples of Work</h2>
+        <h2 className="portfolio-section-title">Featured Work</h2>
         <div className="portfolio-grid">
         {projects.map((project, index) => (
             <div key={index} className="portfolio-card">

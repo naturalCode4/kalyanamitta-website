@@ -19,12 +19,15 @@
     overflow: hidden;
   }
 
+  /* Name, title, and neon tagline: tight line-heights, with the bottom
+     margins measured so the visible gap between the three lines is even
+     (the smaller tagline needs a touch more room above it). */
   .portfolio-hero h2 {
     font-size: 2rem;
     color: #d4af37;
     font-weight: 400;
-    margin-bottom: 0.5rem;
-    margin-top: -0.5rem;
+    line-height: 1.2;
+    margin: 0 0 1.25rem;
     font-family: 'Playfair Display', serif;
   }
   
@@ -43,7 +46,8 @@
   
   .portfolio-hero h1 {
     font-size: 3.5rem;
-    margin-bottom: 1rem;
+    line-height: 1.2;
+    margin-bottom: 0.9rem;
     color: white;
     position: relative;
     z-index: 1;
@@ -54,7 +58,7 @@
     font-weight: 500;
     letter-spacing: 0.02em;
     /* Wide enough to keep all four items on one line on desktop. */
-    max-width: 980px;
+    max-width: 1100px;
     margin: 0 auto;
     /* Neon sign: bright blue letters with clean edges (no tight halo
        smearing them), and the glow pushed out behind as a soft blue haze.
@@ -79,10 +83,16 @@
     border-top: 1px solid #2d3748;
   }
 
-  /* Same plain h2 look as the "Résumé" heading, centered over the grid. */
+  /* Centered over the grid, with the same neon-sign glow as
+     .portfolio-subtitle in the hero. */
   .portfolio-section-title {
     text-align: center;
     margin-bottom: 2.5rem;
+    color: #8ccbff;
+    text-shadow:
+      0 0 8px rgba(30, 130, 255, 0.6),
+      0 0 20px rgba(30, 110, 255, 0.45),
+      0 0 40px rgba(30, 90, 255, 0.3);
   }
   
   .portfolio-grid {
@@ -347,14 +357,14 @@
   display: grid;
   /* Ratio measured so About and the checklist render at about the same
      height (within a line). Both cards stretch to match exactly. */
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: 0.95fr 1fr;
   gap: 2rem;
   align-items: stretch;
   text-align: left;
 }
 
 @media (min-width: 769px) and (max-width: 1200px) {
-  .contact-columns { grid-template-columns: 1.15fr 1fr; }
+  .contact-columns { grid-template-columns: 0.95fr 1fr; }
 }
 
 /* Photos on either side of the heading. */
@@ -370,17 +380,30 @@
   min-width: 0;
 }
 
-/* Desktop only: sit the heading a bit above the photos' midline. Mobile
-   stacks it between the photos, so leave it alone there. */
+/* Desktop: the caption under the hexagon hangs below the photo row instead
+   of taking up height, so both photos and the heading share one midline. */
 @media (min-width: 769px) {
-  .contact-intro {
-    transform: translateY(-4.5rem);
+  .portfolio-photo-figure-captioned {
+    position: relative;
+  }
+
+  .portfolio-photo-figure-captioned .portfolio-caption-below {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+
+  .contact-photo-row {
+    margin-bottom: 2.5rem;
   }
 }
 
 .contact-intro h3 {
-  margin-bottom: 0.5rem;
+  margin-bottom: 1rem;
 }
+
 
 .contact-intro p {
   margin-bottom: 0;
@@ -580,20 +603,31 @@
   margin: 0;
   padding: 2rem 2.25rem;
   background: #1a1a1a;
-  /* Light blue from the hero neon sign (.value-blue's --accent-bright). */
-  border: 1px solid #8ccbff;
+  /* Velvety deep red-purple: a solid wine border with a soft glow outside
+     and a faint inner sheen, so it reads like fabric rather than a line. */
+  border: 2px solid #7a1f4f;
   border-radius: 12px;
+  box-shadow:
+    0 0 18px rgba(122, 31, 79, 0.45),
+    inset 0 0 24px rgba(122, 31, 79, 0.22);
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  /* Top-aligned so the two box titles sit level. */
+  justify-content: flex-start;
+}
+
+.contact-text-col .contact-about-title {
+  text-align: center;
+  margin-bottom: 1.25rem;
 }
 
 .contact-text-col .contact-about p {
   color: #8ccbff;
 }
 
+/* Soft light green, a lighter cousin of the checkmarks so it stays readable. */
 .contact-text-col .contact-highlights li {
-  color: #8ccbff;
+  color: #9fe0b2;
   font-size: 1.1rem;
 }
 

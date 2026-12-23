@@ -75,19 +75,16 @@ const Home = () => {
               </div>
             </div>
             
-            <p className="hero-subtitle">
-              Welcome!
-            </p>
-            <p className="hero-subtitle">
-              It is a joy and honor to support your breakthrough.
-            </p>
-            <p className="hero-subtitle">
-              This is your invitation to this work. Are you ready?
-            </p>
+            {/* Welcome card: greeting, invitation, and the two main CTAs */}
+            <div className="hero-welcome">
+              <p className="hero-welcome-title">Welcome!</p>
+              <p className="hero-welcome-line">It is a joy and honor to support your breakthrough.</p>
+              <p className="hero-welcome-line hero-welcome-invite">This is your invitation to this work. Are you ready?</p>
 
-            <div className="hero-buttons">
-              <Link to="/contact#booking" className="btn btn-outline">Book A Session →</Link>
-              <Link to="/freedom-dojo" className="btn">Apply for the Freedom Dojo →</Link>
+              <div className="hero-buttons">
+                <Link to="/contact#booking" className="btn btn-outline">Book A Session →</Link>
+                <Link to="/freedom-dojo" className="btn">Apply for the Freedom Dojo →</Link>
+              </div>
             </div>
 
           </div>
